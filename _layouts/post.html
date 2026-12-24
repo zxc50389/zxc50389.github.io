@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<article><a href="/">← 返回首頁</a>
+<h1>{{ page.title | escape }}</h1>
+<time>{{ page.date | date: "%Y.%m.%d" }}　{{ page.categories | join: ' · ' | escape }}</time>
+<div class="prose">{{ content }}</div></article>

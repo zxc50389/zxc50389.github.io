@@ -1,0 +1,18 @@
+title: PI 的筆記
+description: PI 的資訊、投資與旅遊紀錄
+url: https://zxc50389.github.io
+author: PI
+lang: zh-TW
+timezone: Asia/Taipei
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+feed:
+  path: atom.xml
+exclude: [README.md]
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
